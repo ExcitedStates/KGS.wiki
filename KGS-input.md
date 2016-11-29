@@ -18,10 +18,10 @@ The `Scripts/kgs_prepare.py` script takes a PDB-file with hydrogens added and pe
 The typical process for preparing a PDB-file (here 1CRN) is therefore to ensure you have the [`reduce`](http://kinemage.biochem.duke.edu/software/reduce.php) binary and run
 
 ```bash
-wget https://files.rcsb.org/view/1CRN.pdb      # Download PDB-file
-reduce 1CRN.pdb > 1CRN.h.pdb                   # Add hydrogens 
-kgs_prepare.py 1CRN.h.pdb                      # Prepare for KGS
-vim 1CRN.h.kgs.pdb                             # Manually verify constraints and CONECT records
+wget https://files.rcsb.org/view/1CRN.pdb   # Download PDB-file
+reduce 1CRN.pdb > 1CRN.h.pdb                # Add hydrogens 
+kgs_prepare.py 1CRN.h.pdb                   # Prepare for KGS
+vim 1CRN.h.kgs.pdb                          # Manually check constraints and connectivity
 ```
 
 
