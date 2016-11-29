@@ -1,4 +1,4 @@
-`kgs_explore` takes a prepared structure file (see How to prepare KGS input) and performs random sampling around it. 
+`kgs_explore` takes a prepared structure file (see [How to prepare KGS input](https://github.com/ExcitedStates/KGS/wiki/KGS-input#how-to-prepare-a-pdb-file-as-input-for-kgs)) and performs random sampling around it. 
 
 # Example
 
