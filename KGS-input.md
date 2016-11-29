@@ -1,4 +1,4 @@
-KGS takes PDB-files as input, but makes some assumptions on index-numbering (e.g. no two atoms have the same ID) and uses specially formatted REMARK records to indicate constraints. Also, when sampling non-standard molecules (ligands or other HETATM records) it is assumed that CONECT records accurately reflect non-standard topologies. 
+KGS takes PDB-files as input, but makes some assumptions on index-numbering (e.g. no two atoms have the same ID) and uses specifically formatted REMARK records to indicate constraints. Also, when sampling non-standard molecules (ligands or other HETATM records) it is assumed that CONECT records accurately reflect non-standard topologies. 
 
 # How to prepare a PDB file as input for KGS
 
