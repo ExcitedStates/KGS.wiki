@@ -1,4 +1,4 @@
-KGS takes PDB-files as input, but makes some assumptions on index-numbering (e.g. no two atoms have the same ID) and uses specifically formatted REMARK records to indicate constraints. Also, when sampling non-standard molecules (ligands or other HETATM records) it is assumed that CONECT records accurately reflect non-standard topologies. 
+KGS takes PDB-files as input and uses specifically formatted REMARK records to indicate constraints and CONECT records to accurately reflect non-standard topologies. 
 
 # How to prepare a PDB file as input for KGS
 
@@ -22,6 +22,6 @@ The `Scripts/kgs_prepare.py` script takes a PDB-file with hydrogens added and pe
 7. Compute covalent bonds for non-standard residues and HETATMs
 8. Compute disulphide bonds
 9. Compute hydrogen bonds
-10. Write result to new PDB-file
+10. Write result to new KGS prepared PDB-file
 
 When the script is invoked on a file named `input.pdb` the result will be stored in `input.kgs.pdb`. 
