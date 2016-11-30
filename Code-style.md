@@ -5,6 +5,7 @@ A couple of conventions that are actively enforced:
 * All class members are prefixed with "m_" to distinguish them from local variables.
 * C++11 features such as range-based for loops and appropriate use of `auto` are encouraged. 
 * Use `nullptr` instead of `NULL`.
+* Never put "using namespace ..." in header files (it infects other header-files)
 
 Some common styles that are discouraged:
 
