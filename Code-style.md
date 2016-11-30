@@ -6,5 +6,7 @@ A couple of conventions that are actively enforced:
 * C++11 features such as range-based for loops and appropriate use of `auto` are encouraged. 
 * Use `nullptr` instead of `NULL`.
 
+Some common styles that are discouraged:
 
-Currently we don't enforce smart pointers and have systematically attempted to avoid them. Despite the obvious advantages using them would require a major refactoring, and would complicate the syntax. 
+* Currently we don't enforce smart pointers and have systematically attempted to avoid them. Despite their obvious advantages, using them would require a major refactoring and would complicate the syntax. 
+* Namespaces are useful, but not yet warranted in this repo
