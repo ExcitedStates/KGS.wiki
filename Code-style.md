@@ -1,0 +1,10 @@
+A couple of conventions that are actively enforced:
+
+* Use Java-style camelCase for classes, functions, and variable names. 
+* Add [doxygen compatible](http://www.stack.nl/~dimitri/doxygen/manual/docblocks.html) comments to header-files for all classes, fields, and functions. Use regular comments (i.e. "//") for lower-level implementation specific comments within source files. 
+* All class members are prefixed with "m_" to distinguish them from local variables.
+* C++11 features such as range-based for loops and appropriate use of `auto` are encouraged. 
+* Use `nullptr` instead of `NULL`.
+
+
+Currently we don't enforce smart pointers and have systematically attempted to avoid them. Despite the obvious advantages using them would require a major refactoring, and would complicate the syntax. 
