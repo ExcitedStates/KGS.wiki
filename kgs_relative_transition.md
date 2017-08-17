@@ -20,6 +20,3 @@ pymol output/conf_*.pdb             # Open generated files in pymol
 PDB files are written in the output repository.
 
 The standart output indicates for each generated conformation and for each couple of atoms the current distance and the goal distance. 
-
-# Related publications
-* TODO: Fill out
