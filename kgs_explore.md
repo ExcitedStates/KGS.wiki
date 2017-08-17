@@ -18,5 +18,5 @@ pymol -c -d 'fetch 3QL3, async=0; remove resn HOH+MN; save 3QL3.nohydro.pdb'
 reduce 3QL3.nohydro.pdb > 3QL3.h.pdb
 kgs_prepare.py 3QL3.h.pdb  # Outputs 3QL3.h.kgs.pdb
 kgs_explore --initial 3QL3.h.kgs.pdb --residueNetwork "resi 16-24 + resi 115-128"
-pymol output/3QL3.h.kgs_new_*.pdb             # Open generated files in pymol
+pymol output/3QL3.h.kgs_new_*.pdb 
 ```
