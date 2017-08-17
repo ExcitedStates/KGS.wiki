@@ -10,6 +10,3 @@ mkdir output                                # KGS can't figure out how to create
 kgs_rigidity --initial 1BRP.h.kgs.pdb       # Perform rigidity analysis
 pymol output/1BRP.h.kgs_pyMol_1.pml         # Open generated files in pymol
 ```
-
-# Related publications
-* Budday, D., Leyendecker, S. & van den Bedem, H.  Geometric analysis characterizes molecular rigidity in generic and non-generic protein configurations. J. Mech. Phys. Solids 83:36-47 (2015)
