@@ -1,8 +1,8 @@
-* Budday, D., Fonseca, R., Leyendecker, S. and van den Bedem, H. [Frustration-guided motion planning reveals conformationaltransitions in proteins](http://onlinelibrary.wiley.com/doi/10.1002/prot.25333/epdf). (2017) Proteins
-* Héliou, A., Budday, D., Fonseca, R., and van den Bedem, H. [Fast, clash-free RNA conformational morphing using molecular junctions](https://doi.org/10.1093/bioinformatics/btx127). (2017) Bioinformatics
-* Fonseca, R., van den Bedem, H. & Bernauer, J. KGSrna: Probing RNA native conformational ensembles with structural constraints. (2016) J. Comput. Biol.
-* Pachov, D.V., Fonseca, R., Arnol, D., Bernauer, J. & van den Bedem, H.  Coupled motions in β2AR:Gαs conformational ensembles. (2016) J. Chem. Theory Comput. 
-* Budday, D., Leyendecker, S. & van den Bedem, H.  Geometric analysis characterizes molecular rigidity in generic and non-generic protein configurations. J. Mech. Phys. Solids 83:36-47 (2015)
-* Pachov, D. V. & van den Bedem, H. Nullspace sampling with holonomic constraints reveals molecular mechanisms of protein Gαs. PLoS Comput. Biol.  11:e1004361 (2015)
-* Fonseca, R., van den Bedem, H. & Bernauer, J. Efficient 3D kinematics-based sampling for nucleic acids. RECOMB (2015)
-* Fonseca, R., Pachov, D. V., Bernauer, J. & van den Bedem, H. Characterizing RNA ensembles from NMR data with kinematic models. Nucl. Acids Res. 42:9562-9572 (2014)
+* Budday, D., Fonseca, R., Leyendecker, S. and van den Bedem, H. [Frustration-guided motion planning reveals conformationaltransitions in proteins](http://onlinelibrary.wiley.com/doi/10.1002/prot.25333/epdf). Proteins (2017) 
+* Héliou, A., Budday, D., Fonseca, R., and van den Bedem, H. [Fast, clash-free RNA conformational morphing using molecular junctions](https://doi.org/10.1093/bioinformatics/btx127). Bioinformatics (2017)
+* Fonseca, R., van den Bedem, H. & Bernauer, J. [KGSrna: Probing RNA native conformational ensembles with structural constraints](http://link.springer.com/chapter/10.1007%2F978-3-319-16706-0_11). J. Comput. Biol. (2016) 
+* Pachov, D.V., Fonseca, R., Arnol, D., Bernauer, J. & van den Bedem, H. [Coupled motions in β2AR:Gαs conformational ensembles](http://pubs.acs.org/doi/abs/10.1021/acs.jctc.5b00995). J. Chem. Theory Comput. (2016) 
+* Budday, D., Leyendecker, S. & van den Bedem, H. [Geometric analysis characterizes molecular rigidity in generic and non-generic protein configurations](https://doi.org/10.1016/j.jmps.2015.06.006). J. Mech. Phys. Solids 83:36-47 (2015)
+* Pachov, D. V. & van den Bedem, H. [Nullspace sampling with holonomic constraints reveals molecular mechanisms of protein Gαs](https://doi.org/10.1371/journal.pcbi.1004361). PLoS Comput. Biol.  11:e1004361 (2015)
+* Fonseca, R., van den Bedem, H. and Bernauer, J. [KGSrna: Efficient 3D kinematics-based sampling for nucleic acids](https://doi.org/10.1007/978-3-319-16706-0_11). LNCS (2015) 
+* Fonseca, R., Pachov, D. V., Bernauer, J. & van den Bedem, H. [Characterizing RNA ensembles from NMR data with kinematic models](https://doi.org/10.1093/nar/gku707). Nucl. Acids Res. 42:9562-9572 (2014)
