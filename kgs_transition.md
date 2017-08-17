@@ -10,6 +10,3 @@ kgs_transition --initial 1A60_0.kgs.pdb \   # Directed sampling from model 0
                --target 1A60_10.kgs.pdb     #  to model 10
 pymol output/1A60*path.pdb             # Open generated files in pymol
 ```
-
-# Related publications
-* TODO: Fill out
