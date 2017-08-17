@@ -1,4 +1,3 @@
-# Related publications
 * Fonseca, R., van den Bedem, H. & Bernauer, J. KGSrna: Probing RNA native conformational ensembles with structural constraints. (2016) J. Comput. Biol.
 * Pachov, D.V., Fonseca, R., Arnol, D., Bernauer, J. & van den Bedem, H.  Coupled motions in β2AR:Gαs conformational ensembles. (2016) J. Chem. Theory Comput. 
 * Budday, D., Leyendecker, S. & van den Bedem, H.  Geometric analysis characterizes molecular rigidity in generic and non-generic protein configurations. J. Mech. Phys. Solids 83:36-47 (2015)
