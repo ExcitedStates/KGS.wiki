@@ -1,5 +1,5 @@
-* Budday, D., Fonseca, R., Leyendecker, S. and van den Bedem, H. [Frustration-guided motion planning reveals conformationaltransitions in proteins](http://onlinelibrary.wiley.com/doi/10.1002/prot.25333/epdf). Proteins (2017) 
-* Héliou, A., Budday, D., Fonseca, R., and van den Bedem, H. [Fast, clash-free RNA conformational morphing using molecular junctions](https://doi.org/10.1093/bioinformatics/btx127). Bioinformatics (2017)
+* Budday, D., Fonseca, R., Leyendecker, S. & van den Bedem, H. [Frustration-guided motion planning reveals conformationaltransitions in proteins](http://onlinelibrary.wiley.com/doi/10.1002/prot.25333/epdf). Proteins (2017) 
+* Héliou, A., Budday, D., Fonseca, R. & van den Bedem, H. [Fast, clash-free RNA conformational morphing using molecular junctions](https://doi.org/10.1093/bioinformatics/btx127). Bioinformatics (2017)
 * Fonseca, R., van den Bedem, H. & Bernauer, J. [KGSrna: Probing RNA native conformational ensembles with structural constraints](http://link.springer.com/chapter/10.1007%2F978-3-319-16706-0_11). J. Comput. Biol. (2016) 
 * Pachov, D.V., Fonseca, R., Arnol, D., Bernauer, J. & van den Bedem, H. [Coupled motions in β2AR:Gαs conformational ensembles](http://pubs.acs.org/doi/abs/10.1021/acs.jctc.5b00995). J. Chem. Theory Comput. (2016) 
 * Budday, D., Leyendecker, S. & van den Bedem, H. [Geometric analysis characterizes molecular rigidity in generic and non-generic protein configurations](https://doi.org/10.1016/j.jmps.2015.06.006). J. Mech. Phys. Solids 83:36-47 (2015)
