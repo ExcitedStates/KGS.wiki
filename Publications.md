@@ -1,3 +1,4 @@
+* Budday, D. [High-Dimensional Robotics at the Nanoscale – Kino-Geometric Modeling of Proteins and Molecular Mechanisms](https://opus4.kobv.de/opus4-fau/frontdoor/index/index/docId/10378). Dissertation (2019), FAU, Germany.
 * Budday, D., Leyendecker, S. & van den Bedem, H. [Kinematic Flexibility Analysis: Hydrogen Bonding Patterns Impart a Spatial Hierarchy of Protein Motion](https://pubs.acs.org/doi/10.1021/acs.jcim.8b00267). J. Chem. Inf. Model. (2018) 
 * Budday, D., Fonseca, R., Leyendecker, S. & van den Bedem, H. [Frustration-guided motion planning reveals conformational transitions in proteins](http://onlinelibrary.wiley.com/doi/10.1002/prot.25333/epdf). Proteins (2017) 
 * Héliou, A., Budday, D., Fonseca, R. & van den Bedem, H. [Fast, clash-free RNA conformational morphing using molecular junctions](https://doi.org/10.1093/bioinformatics/btx127). Bioinformatics (2017)
