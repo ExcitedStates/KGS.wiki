@@ -22,6 +22,7 @@ The `Scripts/kgs_prepare.py` script takes a PDB-file with hydrogens added and pe
 7. Compute covalent bonds for non-standard residues and HETATMs
 8. Compute disulphide bonds
 9. Compute hydrogen bonds
-10. Write result to new KGS prepared PDB-file
+10. Identify hydrophobic interactions (optionally deactivated)
+11. Write result to new KGS prepared PDB-file
 
 When the script is invoked on a file named `input.pdb` the result will be stored in `input.kgs.pdb`. 
