@@ -5,7 +5,7 @@
 ```bash
 wget https://files.rcsb.org/view/1BRP.pdb   # Download Beta barrel
 reduce 1BRP.pdb > 1BRP.h.pdb                # Add hydrogens
-kgs_prepare.py 1BRP.h.pdb                   # Check integrity and add hbonds and hydrophobic constraints
+kgs_prepare.py 1BRP.h.pdb                   # Check integrity, add hbond/hydrophobic constraints
 mkdir output                                # KGS can't figure out how to create a directory yet
 kgs_rigidity --initial 1BRP.h.kgs.pdb       # Perform rigidity analysis
 pymol output/1BRP.h.kgs_pyMol_1.pml         # Open generated files in pymol
