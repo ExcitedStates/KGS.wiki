@@ -1,4 +1,4 @@
-* Budday, D., Leyendecker, S. & van den Bedem, H. [Kinematic Flexibility Analysis: Hydrogen Bonding Patterns Impart a Spatial Hierarchy of Protein Motion](https://pubs.acs.org/doi/10.1021/acs.jcim.8b00267). JCIM (2018) 
+* Budday, D., Leyendecker, S. & van den Bedem, H. [Kinematic Flexibility Analysis: Hydrogen Bonding Patterns Impart a Spatial Hierarchy of Protein Motion](https://pubs.acs.org/doi/10.1021/acs.jcim.8b00267). J. Chem. Inf. Model. (2018) 
 * Budday, D., Fonseca, R., Leyendecker, S. & van den Bedem, H. [Frustration-guided motion planning reveals conformational transitions in proteins](http://onlinelibrary.wiley.com/doi/10.1002/prot.25333/epdf). Proteins (2017) 
 * Héliou, A., Budday, D., Fonseca, R. & van den Bedem, H. [Fast, clash-free RNA conformational morphing using molecular junctions](https://doi.org/10.1093/bioinformatics/btx127). Bioinformatics (2017)
 * Fonseca, R., van den Bedem, H. & Bernauer, J. [KGSrna: Probing RNA native conformational ensembles with structural constraints](http://link.springer.com/chapter/10.1007%2F978-3-319-16706-0_11). J. Comput. Biol. (2016) 
