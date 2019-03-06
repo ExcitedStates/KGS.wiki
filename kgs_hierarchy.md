@@ -1,6 +1,6 @@
 `kgs_hierarchy` takes a prepared structure file (see [How to prepare KGS input](https://github.com/ExcitedStates/KGS/wiki/KGS-input#how-to-prepare-a-pdb-file-as-input-for-kgs)), performs hierarchical analysis of motion modes, and potentially samples modes (a) sorted by singular value or (b) modal free-energy. Some post-processing script and larger data-set analysis can be found in the separate Hierarchy repository.
 
-# Example (provided in examples folder/ADK via Makefile)
+# Example
 
 ```bash
 wget https://files.rcsb.org/view/4ake.pdb   # Download ADK
